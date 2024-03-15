@@ -1,0 +1,1 @@
+@2024 Danny king global concept
